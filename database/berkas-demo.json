@@ -1,0 +1,1852 @@
+{
+  "sk": {
+    "demo-sk-001.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: DEMO/01",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Rina Lestari dan Budi Santoso",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-002.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: DEMO/01",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Rina Lestari dan Budi Santoso",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-003.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/002",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Rina Lestari dan Budi Santoso",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-004.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/002",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Rina Lestari dan Budi Santoso",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-005.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/003",
+      "Perihal: Penugasan pengampu Pemrograman Web kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Tika Maharani dan Nadia Puspita",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-006.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/003",
+      "Perihal: Penugasan pengampu Pemrograman Web kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Tika Maharani dan Nadia Puspita",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-007.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/004",
+      "Perihal: Penugasan pengampu Struktur Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Farhan Pratama dan Sari Wulandari",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-008.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/004",
+      "Perihal: Penugasan pengampu Struktur Data kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Farhan Pratama dan Sari Wulandari",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-009.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/005",
+      "Perihal: Penugasan pengampu Jaringan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Dewi Anggraini dan Bayu Kurniawan",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-010.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/005",
+      "Perihal: Penugasan pengampu Jaringan Komputer kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Dewi Anggraini dan Bayu Kurniawan",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-011.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/006",
+      "Perihal: Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Arif Nugraha dan Dimas Hartono",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-012.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/006",
+      "Perihal: Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Arif Nugraha dan Dimas Hartono",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-013.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/007",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Budi Santoso dan Tika Maharani",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-014.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/007",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Budi Santoso dan Tika Maharani",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-015.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/008",
+      "Perihal: Penugasan pengampu Pemrograman Web kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Nadia Puspita dan Farhan Pratama",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-016.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/008",
+      "Perihal: Penugasan pengampu Pemrograman Web kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Nadia Puspita dan Farhan Pratama",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-017.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/009",
+      "Perihal: Penugasan pengampu Struktur Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Sari Wulandari dan Dewi Anggraini",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-018.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/009",
+      "Perihal: Penugasan pengampu Struktur Data kelas A",
+      "Versi pindai: 2",
+      "Pelaksana: Sari Wulandari dan Dewi Anggraini",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-019.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/010",
+      "Perihal: Penugasan pengampu Jaringan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Bayu Kurniawan dan Arif Nugraha",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-020.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/011",
+      "Perihal: Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Dimas Hartono dan Rina Lestari",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-021.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/012",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Tika Maharani dan Nadia Puspita",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-022.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/013",
+      "Perihal: Penugasan pengampu Pemrograman Web kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Farhan Pratama dan Sari Wulandari",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-023.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/014",
+      "Perihal: Penugasan pengampu Struktur Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Dewi Anggraini dan Bayu Kurniawan",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-024.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/015",
+      "Perihal: Penugasan pengampu Jaringan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Arif Nugraha dan Dimas Hartono",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-025.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/016",
+      "Perihal: Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Rina Lestari dan Budi Santoso",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-026.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/017",
+      "Perihal: Penugasan pengampu Sistem Basis Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Nadia Puspita dan Farhan Pratama",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-027.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/018",
+      "Perihal: Penugasan pengampu Pemrograman Web kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Sari Wulandari dan Dewi Anggraini",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-028.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/019",
+      "Perihal: Penugasan pengampu Struktur Data kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Bayu Kurniawan dan Arif Nugraha",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-029.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/020",
+      "Perihal: Penugasan pengampu Jaringan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Dimas Hartono dan Rina Lestari",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-030.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/021",
+      "Perihal: Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+      "Versi pindai: 1",
+      "Pelaksana: Budi Santoso dan Tika Maharani",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-031.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/022",
+      "Perihal: Penetapan pelaksana seminar komputasi",
+      "Versi pindai: 1",
+      "Pelaksana: Budi Santoso",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-032.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/023",
+      "Perihal: Penetapan pelaksana penyelarasan kurikulum",
+      "Versi pindai: 1",
+      "Pelaksana: Tika Maharani",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-033.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/024",
+      "Perihal: Penetapan pelaksana pembimbingan proyek",
+      "Versi pindai: 1",
+      "Pelaksana: Nadia Puspita",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-034.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/025",
+      "Perihal: Penetapan pelaksana inventaris laboratorium",
+      "Versi pindai: 1",
+      "Pelaksana: Farhan Pratama",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ],
+    "demo-sk-035.pdf": [
+      "Salinan SK Penugasan Dosen",
+      "Nomor SK: SIM/026",
+      "Perihal: Penetapan pelaksana lokakarya pemrograman",
+      "Versi pindai: 1",
+      "Pelaksana: Sari Wulandari",
+      "Data fiktif untuk demonstrasi aplikasi. Tidak berlaku sebagai surat resmi."
+    ]
+  },
+  "bukti": {
+    "demo-bukti-001.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-1.pdf",
+      "Dosen: Rina Lestari",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2026-08-04",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-002.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-2.pdf",
+      "Dosen: Budi Santoso",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2026-08-04",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-003.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-3.pdf",
+      "Dosen: Rina Lestari",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2024-08-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-004.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-4.pdf",
+      "Dosen: Budi Santoso",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2024-08-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-005.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-5.pdf",
+      "Dosen: Tika Maharani",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2024-08-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-006.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-6.pdf",
+      "Dosen: Nadia Puspita",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2024-08-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-007.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-7.pdf",
+      "Dosen: Farhan Pratama",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2024-08-14",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-008.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-8.pdf",
+      "Dosen: Sari Wulandari",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2024-08-14",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-009.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-9.pdf",
+      "Dosen: Dewi Anggraini",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2024-08-08",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-010.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-10.pdf",
+      "Dosen: Bayu Kurniawan",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2024-08-08",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-011.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-11.pdf",
+      "Dosen: Arif Nugraha",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2024-08-09",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-012.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-12.pdf",
+      "Dosen: Dimas Hartono",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2024-08-09",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-013.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-13.pdf",
+      "Dosen: Budi Santoso",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2025-02-10",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-014.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-14.pdf",
+      "Dosen: Tika Maharani",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2025-02-10",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-015.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-15.pdf",
+      "Dosen: Nadia Puspita",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2025-02-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-016.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-16.pdf",
+      "Dosen: Farhan Pratama",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2025-02-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-017.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-17.pdf",
+      "Dosen: Sari Wulandari",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2025-02-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-018.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-18.pdf",
+      "Dosen: Dewi Anggraini",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2025-02-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-019.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-19.pdf",
+      "Dosen: Bayu Kurniawan",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2025-02-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-020.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-20.pdf",
+      "Dosen: Arif Nugraha",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2025-02-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-021.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-21.pdf",
+      "Dosen: Dimas Hartono",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2025-02-14",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-022.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-22.pdf",
+      "Dosen: Rina Lestari",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2025-02-14",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-023.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-23.pdf",
+      "Dosen: Tika Maharani",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2025-08-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-024.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-24.pdf",
+      "Dosen: Nadia Puspita",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2025-08-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-025.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-25.pdf",
+      "Dosen: Farhan Pratama",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2025-08-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-026.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-26.pdf",
+      "Dosen: Sari Wulandari",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2025-08-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-027.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-27.pdf",
+      "Dosen: Dewi Anggraini",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2025-08-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-028.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-28.pdf",
+      "Dosen: Bayu Kurniawan",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2025-08-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-029.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-29.pdf",
+      "Dosen: Arif Nugraha",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2025-08-14",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-030.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-30.pdf",
+      "Dosen: Dimas Hartono",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2025-08-14",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-031.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-31.pdf",
+      "Dosen: Rina Lestari",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2025-08-08",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-032.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-32.pdf",
+      "Dosen: Budi Santoso",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2025-08-08",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-033.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-33.pdf",
+      "Dosen: Nadia Puspita",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2026-02-09",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-034.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-34.pdf",
+      "Dosen: Farhan Pratama",
+      "Kegiatan: Mengajar Sistem Basis Data kelas A",
+      "Tanggal kegiatan: 2026-02-09",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-035.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-35.pdf",
+      "Dosen: Sari Wulandari",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2026-02-10",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-036.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-36.pdf",
+      "Dosen: Dewi Anggraini",
+      "Kegiatan: Mengajar Pemrograman Web kelas A",
+      "Tanggal kegiatan: 2026-02-10",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-037.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-37.pdf",
+      "Dosen: Bayu Kurniawan",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2026-02-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-038.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-38.pdf",
+      "Dosen: Arif Nugraha",
+      "Kegiatan: Mengajar Struktur Data kelas A",
+      "Tanggal kegiatan: 2026-02-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-039.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-39.pdf",
+      "Dosen: Dimas Hartono",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2026-02-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-040.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-40.pdf",
+      "Dosen: Rina Lestari",
+      "Kegiatan: Mengajar Jaringan Komputer kelas A",
+      "Tanggal kegiatan: 2026-02-12",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-041.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-41.pdf",
+      "Dosen: Budi Santoso",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2026-02-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-042.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-42.pdf",
+      "Dosen: Tika Maharani",
+      "Kegiatan: Mengajar Interaksi Manusia dan Komputer kelas A",
+      "Tanggal kegiatan: 2026-02-13",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-043.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-43.pdf",
+      "Dosen: Budi Santoso",
+      "Kegiatan: Seminar komputasi",
+      "Tanggal kegiatan: 2024-08-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-044.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-44.pdf",
+      "Dosen: Tika Maharani",
+      "Kegiatan: Penyelarasan kurikulum",
+      "Tanggal kegiatan: 2025-02-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-045.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-45.pdf",
+      "Dosen: Nadia Puspita",
+      "Kegiatan: Pembimbingan proyek",
+      "Tanggal kegiatan: 2025-08-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-046.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-46.pdf",
+      "Dosen: Farhan Pratama",
+      "Kegiatan: Inventaris laboratorium",
+      "Tanggal kegiatan: 2026-02-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ],
+    "demo-bukti-047.pdf": [
+      "Bukti Pelaksanaan Penugasan",
+      "Berkas: Bukti-Penugasan-47.pdf",
+      "Dosen: Sari Wulandari",
+      "Kegiatan: Lokakarya pemrograman",
+      "Tanggal kegiatan: 2024-08-11",
+      "Data fiktif untuk demonstrasi aplikasi."
+    ]
+  },
+  "rekap": {
+    "2-1.json": {
+      "id_laporan": 2,
+      "putaran": 1,
+      "dosen": "Budi Santoso",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 4,
+          "kegiatan": "Mengajar Sistem Basis Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 4,
+              "no_versi": 2,
+              "nomor_sk": "SIM/002",
+              "perihal": "Penugasan pengampu Sistem Basis Data kelas A",
+              "nama_asli": "SIM-002-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Sistem Basis Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 4,
+          "judul": "Bukti pengajaran Sistem Basis Data",
+          "tgl_kegiatan": "2024-08-12",
+          "nama_asli": "Bukti-Penugasan-4.pdf"
+        }
+      ]
+    },
+    "3-1.json": {
+      "id_laporan": 3,
+      "putaran": 1,
+      "dosen": "Tika Maharani",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 5,
+          "kegiatan": "Mengajar Pemrograman Web kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 6,
+              "no_versi": 2,
+              "nomor_sk": "SIM/003",
+              "perihal": "Penugasan pengampu Pemrograman Web kelas A",
+              "nama_asli": "SIM-003-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Pemrograman Web kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 5,
+          "judul": "Bukti pengajaran Pemrograman Web",
+          "tgl_kegiatan": "2024-08-13",
+          "nama_asli": "Bukti-Penugasan-5.pdf"
+        }
+      ]
+    },
+    "4-1.json": {
+      "id_laporan": 4,
+      "putaran": 1,
+      "dosen": "Nadia Puspita",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 6,
+          "kegiatan": "Mengajar Pemrograman Web kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 6,
+              "no_versi": 2,
+              "nomor_sk": "SIM/003",
+              "perihal": "Penugasan pengampu Pemrograman Web kelas A",
+              "nama_asli": "SIM-003-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Pemrograman Web kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 6,
+          "judul": "Bukti pengajaran Pemrograman Web",
+          "tgl_kegiatan": "2024-08-13",
+          "nama_asli": "Bukti-Penugasan-6.pdf"
+        }
+      ]
+    },
+    "5-1.json": {
+      "id_laporan": 5,
+      "putaran": 1,
+      "dosen": "Farhan Pratama",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 7,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 8,
+              "no_versi": 2,
+              "nomor_sk": "SIM/004",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-004-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Melaksanakan perkuliahan dan mengumpulkan bukti kegiatan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 7,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2024-08-14",
+          "nama_asli": "Bukti-Penugasan-7.pdf"
+        }
+      ]
+    },
+    "5-2.json": {
+      "id_laporan": 5,
+      "putaran": 2,
+      "dosen": "Farhan Pratama",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-04 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 7,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 8,
+              "no_versi": 2,
+              "nomor_sk": "SIM/004",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-004-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Struktur Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 7,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2024-08-14",
+          "nama_asli": "Bukti-Penugasan-7.pdf"
+        }
+      ]
+    },
+    "6-1.json": {
+      "id_laporan": 6,
+      "putaran": 1,
+      "dosen": "Sari Wulandari",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 8,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 8,
+              "no_versi": 2,
+              "nomor_sk": "SIM/004",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-004-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Struktur Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 8,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2024-08-14",
+          "nama_asli": "Bukti-Penugasan-8.pdf"
+        }
+      ]
+    },
+    "7-1.json": {
+      "id_laporan": 7,
+      "putaran": 1,
+      "dosen": "Dewi Anggraini",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 9,
+          "kegiatan": "Mengajar Jaringan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 10,
+              "no_versi": 2,
+              "nomor_sk": "SIM/005",
+              "perihal": "Penugasan pengampu Jaringan Komputer kelas A",
+              "nama_asli": "SIM-005-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Jaringan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 9,
+          "judul": "Bukti pengajaran Jaringan Komputer",
+          "tgl_kegiatan": "2024-08-08",
+          "nama_asli": "Bukti-Penugasan-9.pdf"
+        }
+      ]
+    },
+    "8-1.json": {
+      "id_laporan": 8,
+      "putaran": 1,
+      "dosen": "Bayu Kurniawan",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 10,
+          "kegiatan": "Mengajar Jaringan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 10,
+              "no_versi": 2,
+              "nomor_sk": "SIM/005",
+              "perihal": "Penugasan pengampu Jaringan Komputer kelas A",
+              "nama_asli": "SIM-005-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Jaringan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 10,
+          "judul": "Bukti pengajaran Jaringan Komputer",
+          "tgl_kegiatan": "2024-08-08",
+          "nama_asli": "Bukti-Penugasan-10.pdf"
+        }
+      ]
+    },
+    "9-1.json": {
+      "id_laporan": 9,
+      "putaran": 1,
+      "dosen": "Arif Nugraha",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 11,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 12,
+              "no_versi": 2,
+              "nomor_sk": "SIM/006",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-006-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Melaksanakan perkuliahan dan mengumpulkan bukti kegiatan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 11,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2024-08-09",
+          "nama_asli": "Bukti-Penugasan-11.pdf"
+        }
+      ]
+    },
+    "9-2.json": {
+      "id_laporan": 9,
+      "putaran": 2,
+      "dosen": "Arif Nugraha",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-04 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 11,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 12,
+              "no_versi": 2,
+              "nomor_sk": "SIM/006",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-006-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Interaksi Manusia dan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 11,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2024-08-09",
+          "nama_asli": "Bukti-Penugasan-11.pdf"
+        }
+      ]
+    },
+    "10-1.json": {
+      "id_laporan": 10,
+      "putaran": 1,
+      "dosen": "Dimas Hartono",
+      "periode": "Ganjil 2024/2025",
+      "tgl_awal": "2024-08-01",
+      "tgl_akhir": "2025-01-31",
+      "diajukan_pada": "2025-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 12,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2024-08-01",
+          "akhir_berlaku": "2025-01-31",
+          "sk": [
+            {
+              "id_versi": 12,
+              "no_versi": 2,
+              "nomor_sk": "SIM/006",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-006-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Interaksi Manusia dan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 12,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2024-08-09",
+          "nama_asli": "Bukti-Penugasan-12.pdf"
+        }
+      ]
+    },
+    "12-1.json": {
+      "id_laporan": 12,
+      "putaran": 1,
+      "dosen": "Tika Maharani",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 14,
+          "kegiatan": "Mengajar Sistem Basis Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 14,
+              "no_versi": 2,
+              "nomor_sk": "SIM/007",
+              "perihal": "Penugasan pengampu Sistem Basis Data kelas A",
+              "nama_asli": "SIM-007-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Sistem Basis Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 14,
+          "judul": "Bukti pengajaran Sistem Basis Data",
+          "tgl_kegiatan": "2025-02-10",
+          "nama_asli": "Bukti-Penugasan-14.pdf"
+        }
+      ]
+    },
+    "13-1.json": {
+      "id_laporan": 13,
+      "putaran": 1,
+      "dosen": "Nadia Puspita",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 15,
+          "kegiatan": "Mengajar Pemrograman Web kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 16,
+              "no_versi": 2,
+              "nomor_sk": "SIM/008",
+              "perihal": "Penugasan pengampu Pemrograman Web kelas A",
+              "nama_asli": "SIM-008-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Pemrograman Web kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 15,
+          "judul": "Bukti pengajaran Pemrograman Web",
+          "tgl_kegiatan": "2025-02-11",
+          "nama_asli": "Bukti-Penugasan-15.pdf"
+        }
+      ]
+    },
+    "14-1.json": {
+      "id_laporan": 14,
+      "putaran": 1,
+      "dosen": "Farhan Pratama",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 16,
+          "kegiatan": "Mengajar Pemrograman Web kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 16,
+              "no_versi": 2,
+              "nomor_sk": "SIM/008",
+              "perihal": "Penugasan pengampu Pemrograman Web kelas A",
+              "nama_asli": "SIM-008-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Pemrograman Web kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 16,
+          "judul": "Bukti pengajaran Pemrograman Web",
+          "tgl_kegiatan": "2025-02-11",
+          "nama_asli": "Bukti-Penugasan-16.pdf"
+        }
+      ]
+    },
+    "15-1.json": {
+      "id_laporan": 15,
+      "putaran": 1,
+      "dosen": "Sari Wulandari",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 17,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 18,
+              "no_versi": 2,
+              "nomor_sk": "SIM/009",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-009-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Melaksanakan perkuliahan dan mengumpulkan bukti kegiatan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 17,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2025-02-12",
+          "nama_asli": "Bukti-Penugasan-17.pdf"
+        }
+      ]
+    },
+    "15-2.json": {
+      "id_laporan": 15,
+      "putaran": 2,
+      "dosen": "Sari Wulandari",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-04 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 17,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 18,
+              "no_versi": 2,
+              "nomor_sk": "SIM/009",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-009-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Struktur Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 17,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2025-02-12",
+          "nama_asli": "Bukti-Penugasan-17.pdf"
+        }
+      ]
+    },
+    "16-1.json": {
+      "id_laporan": 16,
+      "putaran": 1,
+      "dosen": "Dewi Anggraini",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 18,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 18,
+              "no_versi": 2,
+              "nomor_sk": "SIM/009",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-009-Versi-2.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Struktur Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 18,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2025-02-12",
+          "nama_asli": "Bukti-Penugasan-18.pdf"
+        }
+      ]
+    },
+    "17-1.json": {
+      "id_laporan": 17,
+      "putaran": 1,
+      "dosen": "Bayu Kurniawan",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 19,
+          "kegiatan": "Mengajar Jaringan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 19,
+              "no_versi": 1,
+              "nomor_sk": "SIM/010",
+              "perihal": "Penugasan pengampu Jaringan Komputer kelas A",
+              "nama_asli": "SIM-010-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Jaringan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 19,
+          "judul": "Bukti pengajaran Jaringan Komputer",
+          "tgl_kegiatan": "2025-02-13",
+          "nama_asli": "Bukti-Penugasan-19.pdf"
+        }
+      ]
+    },
+    "18-1.json": {
+      "id_laporan": 18,
+      "putaran": 1,
+      "dosen": "Arif Nugraha",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 20,
+          "kegiatan": "Mengajar Jaringan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 19,
+              "no_versi": 1,
+              "nomor_sk": "SIM/010",
+              "perihal": "Penugasan pengampu Jaringan Komputer kelas A",
+              "nama_asli": "SIM-010-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Jaringan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 20,
+          "judul": "Bukti pengajaran Jaringan Komputer",
+          "tgl_kegiatan": "2025-02-13",
+          "nama_asli": "Bukti-Penugasan-20.pdf"
+        }
+      ]
+    },
+    "19-1.json": {
+      "id_laporan": 19,
+      "putaran": 1,
+      "dosen": "Dimas Hartono",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 21,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 20,
+              "no_versi": 1,
+              "nomor_sk": "SIM/011",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-011-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Melaksanakan perkuliahan dan mengumpulkan bukti kegiatan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 21,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2025-02-14",
+          "nama_asli": "Bukti-Penugasan-21.pdf"
+        }
+      ]
+    },
+    "19-2.json": {
+      "id_laporan": 19,
+      "putaran": 2,
+      "dosen": "Dimas Hartono",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-04 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 21,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 20,
+              "no_versi": 1,
+              "nomor_sk": "SIM/011",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-011-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Interaksi Manusia dan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 21,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2025-02-14",
+          "nama_asli": "Bukti-Penugasan-21.pdf"
+        }
+      ]
+    },
+    "20-1.json": {
+      "id_laporan": 20,
+      "putaran": 1,
+      "dosen": "Rina Lestari",
+      "periode": "Genap 2024/2025",
+      "tgl_awal": "2025-02-01",
+      "tgl_akhir": "2025-07-31",
+      "diajukan_pada": "2025-08-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 22,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-02-01",
+          "akhir_berlaku": "2025-07-31",
+          "sk": [
+            {
+              "id_versi": 20,
+              "no_versi": 1,
+              "nomor_sk": "SIM/011",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-011-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Interaksi Manusia dan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 22,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2025-02-14",
+          "nama_asli": "Bukti-Penugasan-22.pdf"
+        }
+      ]
+    },
+    "22-1.json": {
+      "id_laporan": 22,
+      "putaran": 1,
+      "dosen": "Nadia Puspita",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 24,
+          "kegiatan": "Mengajar Sistem Basis Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 21,
+              "no_versi": 1,
+              "nomor_sk": "SIM/012",
+              "perihal": "Penugasan pengampu Sistem Basis Data kelas A",
+              "nama_asli": "SIM-012-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Sistem Basis Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 24,
+          "judul": "Bukti pengajaran Sistem Basis Data",
+          "tgl_kegiatan": "2025-08-11",
+          "nama_asli": "Bukti-Penugasan-24.pdf"
+        }
+      ]
+    },
+    "23-1.json": {
+      "id_laporan": 23,
+      "putaran": 1,
+      "dosen": "Farhan Pratama",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 25,
+          "kegiatan": "Mengajar Pemrograman Web kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 22,
+              "no_versi": 1,
+              "nomor_sk": "SIM/013",
+              "perihal": "Penugasan pengampu Pemrograman Web kelas A",
+              "nama_asli": "SIM-013-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Pemrograman Web kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 25,
+          "judul": "Bukti pengajaran Pemrograman Web",
+          "tgl_kegiatan": "2025-08-12",
+          "nama_asli": "Bukti-Penugasan-25.pdf"
+        }
+      ]
+    },
+    "24-1.json": {
+      "id_laporan": 24,
+      "putaran": 1,
+      "dosen": "Sari Wulandari",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 26,
+          "kegiatan": "Mengajar Pemrograman Web kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 22,
+              "no_versi": 1,
+              "nomor_sk": "SIM/013",
+              "perihal": "Penugasan pengampu Pemrograman Web kelas A",
+              "nama_asli": "SIM-013-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Pemrograman Web kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 26,
+          "judul": "Bukti pengajaran Pemrograman Web",
+          "tgl_kegiatan": "2025-08-12",
+          "nama_asli": "Bukti-Penugasan-26.pdf"
+        }
+      ]
+    },
+    "25-1.json": {
+      "id_laporan": 25,
+      "putaran": 1,
+      "dosen": "Dewi Anggraini",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 27,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 23,
+              "no_versi": 1,
+              "nomor_sk": "SIM/014",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-014-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Melaksanakan perkuliahan dan mengumpulkan bukti kegiatan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 27,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2025-08-13",
+          "nama_asli": "Bukti-Penugasan-27.pdf"
+        }
+      ]
+    },
+    "25-2.json": {
+      "id_laporan": 25,
+      "putaran": 2,
+      "dosen": "Dewi Anggraini",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-04 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 27,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 23,
+              "no_versi": 1,
+              "nomor_sk": "SIM/014",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-014-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Struktur Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 27,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2025-08-13",
+          "nama_asli": "Bukti-Penugasan-27.pdf"
+        }
+      ]
+    },
+    "26-1.json": {
+      "id_laporan": 26,
+      "putaran": 1,
+      "dosen": "Bayu Kurniawan",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 28,
+          "kegiatan": "Mengajar Struktur Data kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 23,
+              "no_versi": 1,
+              "nomor_sk": "SIM/014",
+              "perihal": "Penugasan pengampu Struktur Data kelas A",
+              "nama_asli": "SIM-014-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Struktur Data kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 28,
+          "judul": "Bukti pengajaran Struktur Data",
+          "tgl_kegiatan": "2025-08-13",
+          "nama_asli": "Bukti-Penugasan-28.pdf"
+        }
+      ]
+    },
+    "27-1.json": {
+      "id_laporan": 27,
+      "putaran": 1,
+      "dosen": "Arif Nugraha",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 29,
+          "kegiatan": "Mengajar Jaringan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 24,
+              "no_versi": 1,
+              "nomor_sk": "SIM/015",
+              "perihal": "Penugasan pengampu Jaringan Komputer kelas A",
+              "nama_asli": "SIM-015-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Jaringan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 29,
+          "judul": "Bukti pengajaran Jaringan Komputer",
+          "tgl_kegiatan": "2025-08-14",
+          "nama_asli": "Bukti-Penugasan-29.pdf"
+        }
+      ]
+    },
+    "28-1.json": {
+      "id_laporan": 28,
+      "putaran": 1,
+      "dosen": "Dimas Hartono",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 30,
+          "kegiatan": "Mengajar Jaringan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 24,
+              "no_versi": 1,
+              "nomor_sk": "SIM/015",
+              "perihal": "Penugasan pengampu Jaringan Komputer kelas A",
+              "nama_asli": "SIM-015-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Jaringan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 30,
+          "judul": "Bukti pengajaran Jaringan Komputer",
+          "tgl_kegiatan": "2025-08-14",
+          "nama_asli": "Bukti-Penugasan-30.pdf"
+        }
+      ]
+    },
+    "29-1.json": {
+      "id_laporan": 29,
+      "putaran": 1,
+      "dosen": "Rina Lestari",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 31,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 25,
+              "no_versi": 1,
+              "nomor_sk": "SIM/016",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-016-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Melaksanakan perkuliahan dan mengumpulkan bukti kegiatan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 31,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2025-08-08",
+          "nama_asli": "Bukti-Penugasan-31.pdf"
+        }
+      ]
+    },
+    "29-2.json": {
+      "id_laporan": 29,
+      "putaran": 2,
+      "dosen": "Rina Lestari",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-04 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 31,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 25,
+              "no_versi": 1,
+              "nomor_sk": "SIM/016",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-016-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Interaksi Manusia dan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 31,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2025-08-08",
+          "nama_asli": "Bukti-Penugasan-31.pdf"
+        }
+      ]
+    },
+    "30-1.json": {
+      "id_laporan": 30,
+      "putaran": 1,
+      "dosen": "Budi Santoso",
+      "periode": "Ganjil 2025/2026",
+      "tgl_awal": "2025-08-01",
+      "tgl_akhir": "2026-01-31",
+      "diajukan_pada": "2026-02-01 02:00:00",
+      "tugas": [
+        {
+          "id_penugasan": 32,
+          "kegiatan": "Mengajar Interaksi Manusia dan Komputer kelas A",
+          "peran": "Pengampu",
+          "mulai_berlaku": "2025-08-01",
+          "akhir_berlaku": "2026-01-31",
+          "sk": [
+            {
+              "id_versi": 25,
+              "no_versi": 1,
+              "nomor_sk": "SIM/016",
+              "perihal": "Penugasan pengampu Interaksi Manusia dan Komputer kelas A",
+              "nama_asli": "SIM-016-Versi-1.pdf"
+            }
+          ],
+          "uraian_capaian": "Menyelesaikan pengajaran Interaksi Manusia dan Komputer kelas A sesuai jadwal dengan dokumentasi pelaksanaan."
+        }
+      ],
+      "bukti": [
+        {
+          "id_bukti": 32,
+          "judul": "Bukti pengajaran Interaksi Manusia dan Komputer",
+          "tgl_kegiatan": "2025-08-08",
+          "nama_asli": "Bukti-Penugasan-32.pdf"
+        }
+      ]
+    }
+  }
+}

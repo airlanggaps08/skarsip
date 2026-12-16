@@ -1,0 +1,8 @@
+/config/local.php
+/storage/sk/*
+/storage/bukti/*
+/storage/rekap/*
+/storage/tmp/*
+/.verification/
+/tools/tailwindcss.exe
+
