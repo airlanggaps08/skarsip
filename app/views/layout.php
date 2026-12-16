@@ -73,7 +73,7 @@ $renderMenu = static function (string $class) use ($navigation, $menuIcons, $rou
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($title) ?> · Arsip SK Dosen</title>
-    <link rel="stylesheet" href="assets/app.css?v=login-split-2">
+    <link rel="stylesheet" href="assets/app.css?v=skarsip-logo-2">
 </head>
 <body class="<?= $print ? 'print-page' : ($account ? 'app-page' : 'guest-page') ?>">
 <?php if ($print): ?>
@@ -82,7 +82,7 @@ $renderMenu = static function (string $class) use ($navigation, $menuIcons, $rou
 <?php elseif ($account): ?>
     <a class="skip-link" href="#konten">Lewati ke konten</a>
     <header class="topbar navigasi">
-        <a class="brand" href="<?= e(url($home)) ?>"><i class="brand-mark" aria-hidden="true"></i><span>Arsip SK Dosen</span></a>
+        <a class="brand" href="<?= e(url($home)) ?>"><span class="brand-crop"><img class="brand-logo" src="assets/skarsip-logo.jpeg" alt="SKarsip"></span></a>
         <div class="account-area">
             <span class="account-name"><strong title="<?= e($account['nama']) ?>"><?= e($account['nama']) ?></strong><small><?= admin() ? 'Pengelola prodi' : 'Dosen' ?></small></span>
             <form method="post" action="<?= e(url('keluar')) ?>"><?php csrf(); ?><button class="btn logout" type="submit">Keluar</button></form>
@@ -103,7 +103,7 @@ $renderMenu = static function (string $class) use ($navigation, $menuIcons, $rou
 <?php else: ?>
     <main class="login-shell">
         <section class="login-identity">
-            <div class="brand"><i class="brand-mark" aria-hidden="true"></i><span>Arsip SK Dosen</span></div>
+            <div class="brand"><span class="brand-crop"><img class="brand-logo" src="assets/skarsip-logo.jpeg" alt="SKarsip"></span></div>
             <div class="login-story">
                 <h1>Kelola penugasan<br>dengan lebih mudah.</h1>
                 <p>Simpan surat, temukan tugas mengajar, dan siapkan laporan kinerja dari satu ruang kerja.</p>
