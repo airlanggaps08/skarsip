@@ -277,6 +277,7 @@ return [
     'sk-detail' => 'arcSkDetail',
     'sk-baru' => 'arcNewSk',
     'buat-sk' => 'arcCreateSk',
+    'hapus-sk' => 'arcDeleteSk',
     'tambah-versi' => 'arcAddVersion',
     'bagikan-sk' => 'arcShareSk',
     'buat-tugas' => 'arcCreateTasks',

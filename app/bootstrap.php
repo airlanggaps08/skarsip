@@ -5,7 +5,7 @@ declare(strict_types=1);
 const ROOT_DIR = __DIR__ . '/..';
 const ACTIONS = [
     'masuk', 'keluar', 'simpan-akun', 'reset-sandi', 'simpan-referensi', 'tambah-slot',
-    'atur-alokasi', 'simpan-kelas', 'buat-sk', 'tambah-versi', 'buat-tugas', 'tautkan-tugas',
+    'atur-alokasi', 'simpan-kelas', 'buat-sk', 'hapus-sk', 'tambah-versi', 'buat-tugas', 'tautkan-tugas',
     'akhiri-tugas', 'bagikan-sk', 'buka-sk', 'catat-pertemuan', 'tutup-pertemuan', 'unggah-bukti',
     'tautkan-bukti', 'ajukan-koreksi', 'proses-koreksi', 'tanggapi-koreksi', 'buat-draf',
     'simpan-isi', 'kirim-laporan', 'tunjuk-pemeriksa', 'putuskan',

@@ -176,6 +176,60 @@ function arcCreateSk(): void
     }, 'arcNewSk');
 }
 
+function arcSkDeleteReferences(int $id): array
+{
+    return row('SELECT
+        (SELECT COUNT(DISTINCT dp.id_penugasan) FROM dasar_penugasan dp JOIN versi_sk v ON v.id_versi=dp.id_versi WHERE v.id_sk=?) AS tugas,
+        (SELECT COUNT(*) FROM distribusi_sk d JOIN versi_sk v ON v.id_versi=d.id_versi WHERE v.id_sk=?) AS salinan,
+        (SELECT COUNT(*) FROM pengajuan_koreksi k JOIN versi_sk v ON v.id_versi=k.id_versi WHERE v.id_sk=?) AS koreksi', [$id, $id, $id]) ?? ['tugas' => 0, 'salinan' => 0, 'koreksi' => 0];
+}
+
+function arcSkDeleteBlockMessage(array $references): string
+{
+    $reasons = [];
+    if ((int) $references['tugas'] > 0) { $reasons[] = 'terhubung dengan ' . $references['tugas'] . ' penugasan'; }
+    if ((int) $references['salinan'] > 0) { $reasons[] = 'sudah dibagikan kepada ' . $references['salinan'] . ' penerima'; }
+    if ((int) $references['koreksi'] > 0) { $reasons[] = 'memiliki ' . $references['koreksi'] . ' pengajuan koreksi'; }
+    return $reasons ? 'SK tidak dapat dihapus karena ' . implode(', ', $reasons) . '. Riwayat terkait harus tetap tersimpan.' : '';
+}
+
+function arcDeleteSk(): void
+{
+    requireAdmin();
+    $id = uid();
+    arcGetSk($id);
+    arcFormAction(function () use ($id): void {
+        once("hapus-sk-$id");
+        if (input('konfirmasi') !== 'HAPUS') {
+            fail('Ketik HAPUS pada kolom konfirmasi untuk melanjutkan.');
+        }
+        $versions = tx(function () use ($id): array {
+            if (!arcLockRows('surat_keputusan', 'id_sk', [$id])) {
+                notFound();
+            }
+            $versions = arcLockRows('versi_sk', 'id_sk', [$id]);
+            if (!$versions) {
+                fail('Versi berkas SK tidak ditemukan. Muat ulang halaman sebelum mencoba kembali.', 409);
+            }
+            $blocked = arcSkDeleteBlockMessage(arcSkDeleteReferences($id));
+            if ($blocked !== '') {
+                fail($blocked, 409);
+            }
+            run('DELETE FROM versi_sk WHERE id_sk=?', [$id]);
+            run('DELETE FROM surat_keputusan WHERE id_sk=?', [$id]);
+            return $versions;
+        });
+        foreach ($versions as $version) {
+            $path = filePath('sk', $version['kunci_file']);
+            if (is_file($path) && !unlink($path)) {
+                error_log('Unable to remove deleted SK file: ' . $path);
+            }
+        }
+        flash('SK dan seluruh versi berkasnya berhasil dihapus.');
+        go('arsip');
+    }, fn () => arcSkDetail('hapus'));
+}
+
 function arcInsertVersion(int $sk, int $number, ?string $note, array $file): int
 {
     run("INSERT INTO versi_sk(id_sk,no_versi,status_versi,diunggah_pada,catatan,kunci_file,nama_asli,mime,ukuran_byte) VALUES (?,?,'AKTIF',?,?,?,?,?,?)", [
@@ -266,11 +320,13 @@ function arcSkDetail(?string $forcedMode = null): void
         'tugas' => 'Tambah penugasan',
         'tautkan' => 'Tautkan penugasan',
         'akhiri' => 'Akhiri penugasan',
+        'hapus' => 'Hapus SK',
         '' => 'Detail SK',
         default => '',
     };
     if ($title === '') { notFound(); }
-    page($title, function () use ($id, $sk, $versions, $mode) {
+    $deleteReferences = $mode === 'hapus' ? arcSkDeleteReferences($id) : [];
+    page($title, function () use ($id, $sk, $versions, $mode, $deleteReferences) {
         $back = $mode === ''
             ? arcBackFilters(['q', 'unit', 'jenis', 'periode', 'dosen', 'urut', 'halaman'], ['nomor', 'nomor-turun', 'tanggal', 'tanggal-turun'])
             : ['id' => $id];
@@ -297,8 +353,18 @@ function arcSkDetail(?string $forcedMode = null): void
                     arcTaskForm($id, $versions);
                 } elseif ($mode === 'tautkan') {
                     arcTaskLinkForm($id, $versions);
-                } else {
+                } elseif ($mode === 'akhiri') {
                     arcTaskEndForm($id);
+                } else {
+                    $blocked = arcSkDeleteBlockMessage($deleteReferences);
+                    if ($blocked !== '') { ?><p class="notice notice-error" role="status"><?= e($blocked) ?></p>
+                    <?php } else { ?>
+                        <p class="notice notice-warning" role="status">Penghapusan permanen ini juga menghapus seluruh versi PDF surat. Lanjutkan hanya jika nomor atau perihal salah dan surat belum dibagikan atau dipakai pada penugasan.</p>
+                        <?php arcPost('hapus-sk', ['id' => $id], false, "hapus-sk-$id"); ?>
+                            <?php arcField('Ketik HAPUS untuk konfirmasi', 'konfirmasi', input('konfirmasi'), 'text', true, 'autocomplete="off" maxlength="10"'); ?>
+                            <div class="actions"><button class="btn btn-danger" type="submit">Hapus SK dan seluruh versinya</button></div>
+                        </form>
+                    <?php }
                 } ?>
             </section>
         <?php } else { arcSkSummary($id, $sk, $versions); } ?>
@@ -322,6 +388,7 @@ function arcSkSummary(int $id, array $sk, array $versions): void
                 <div class="heading-actions actions aksi">
                     <?php if ($activeVersion) { arcOpenPdf($activeVersion, 'Buka SK aktif', 'btn btn-primary'); } ?>
                     <?php arcLink('sk-detail', 'Bagikan SK', ['id' => $id, 'mode' => 'bagikan'], 'btn'); ?>
+                    <?php arcLink('sk-detail', 'Hapus SK', ['id' => $id, 'mode' => 'hapus'], 'btn btn-danger'); ?>
                 </div>
             </header>
             <dl class="record-meta">
