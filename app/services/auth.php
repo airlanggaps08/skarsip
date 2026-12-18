@@ -65,6 +65,18 @@ function loginForm(string $error = '', string $username = ''): void
             <?php if ($error): ?><p id="login-error" role="alert" class="field-error"><?= e($error) ?></p><?php endif; ?>
             <button class="btn btn-primary" type="submit">Masuk</button>
         </form>
+        <aside class="demo-accounts" aria-labelledby="demo-accounts-title">
+            <h3 id="demo-accounts-title">Akun demo</h3>
+            <dl class="demo-account-list">
+                <div><dt>Pengelola</dt><dd><code>pengelola</code></dd></div>
+                <div>
+                    <dt>Dosen</dt>
+                    <dd><code>rina</code>, <code>budi</code>, <code>tika</code>, <code>nadia</code>, <code>farhan</code>, <code>sari</code>, <code>dewi</code>, <code>bayu</code>, <code>arif</code></dd>
+                </div>
+                <div><dt>Kata sandi semua akun</dt><dd><code class="demo-password">DemoArsip123!</code></dd></div>
+            </dl>
+            <p class="demo-account-note">Data ini untuk demo. Perubahan pada akun bersama dapat terlihat oleh pengguna lain.</p>
+        </aside>
     <?php });
 }
 
