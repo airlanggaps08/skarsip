@@ -1,0 +1,12 @@
+{
+  "name": "skarsip/arsip-sk-dosen",
+  "description": "Aplikasi arsip SK dosen berbasis PHP native",
+  "type": "project",
+  "require": {
+    "php": ">=8.3",
+    "ext-fileinfo": "*",
+    "ext-mbstring": "*",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  }
+}
